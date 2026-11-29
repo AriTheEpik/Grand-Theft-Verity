@@ -1,0 +1,26 @@
+
+# Godot generated cache
+.godot/
+
+# Exported builds
+/builds/
+/exports/
+export.cfg
+export_presets.cfg
+
+# IDE settings
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.bak
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Windows temporary files
+$RECYCLE.BIN/
